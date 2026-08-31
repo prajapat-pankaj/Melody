@@ -4,7 +4,7 @@
 - This is a small static music-player UI.
 - `index.html` contains the page structure, navigation, profile, playlist sidebar, and current-track markup.
 - `style.css` contains all layout, typography, colors, spacing, and responsive styling.
-- `jp.png` and `song.png` are local image assets referenced by the page.
+- box1.jpg, box2.jpg, box3.jpg, box4jpg, box5.webp, box6.jpg, box7.jpg, hero.png and user.png are local image assets referenced by the page.
 
 ## Working conventions
 - Keep markup changes in `index.html` and presentation changes in `style.css`.
