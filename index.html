@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me♪ody Music Player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Logo, nav Links, Search Bar -->
+
+    <header class="topbar">
+        <div id="logo">
+            &#9835; Me♪ody
+        </div>
+
+        <nav id="main-nav">
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#library">Library</a>
+            <a href="#radio">Radio</a>
+        </nav>
+
+        <input placeholder="Search in  &#9835; Me♪ody " class="input" name="search" type="text">
+        
+        <div id="user-menu">
+            <img src="user.png" alt="Profile">
+            <a href="#">Pankaj</a>
+            <a href="#messages" aria-label="Messages">&#x2709;</a>
+        </div>
+    </header>
+
+    <!-- Side bar -->
+    <div class="page-shell">
+        <aside class="sidebar">
+            <nav id="menu-item" aria-label="Library menu">
+                <a href="#like">&#9825; Like Songs</a>
+                <a href="#recenty">Recent Played</a>
+            
+                <h5>YOUR PLAYLISTS</h5>
+                <a href="#list">Playlist</a>
+                <a href="#">Chill Vibes</a>
+                <a href="#">Workout Hits</a>
+                <a href="#">Road Trip</a>
+                <button>+ Create Playlist</button>
+            </nav>
+        </aside>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <span class="badge">FEATURED</span>
+
+                    <h1>The Weeknd<br>New Album</h1>
+
+                    <p>
+                        Hear the new album exclusively
+                        on Music Share.
+                    </p>
+
+                    <button class="play-button">
+                        ▶ Listen Now
+                    </button>
+                </div>
+            </section>
+
+            <section id="new-releases">
+                <div class="section-header">
+                    <h2>New Releases</h2>
+                    <a href="#">View all →</a>
+                </div>
+
+                <div class="card-grid">
+                    <article class="music-card">
+                        <img src="box1.jpg" alt="Album">
+                        <h3>Dawn FM</h3>
+                        <p>The Weeknd</p>
+                        <button>▶</button>
+                    </article>
+
+                    <article class="music-card">
+                        <img src="box2.jpg" alt="Album">
+                        <h3>Endless Summer</h3>
+                        <p>Miley Cyrus</p>
+                        <button>▶</button>
+                    </article>
+
+                    <article class="music-card">
+                        <img src="box3.jpg" alt="Album">
+                        <h3>UTOPIA</h3>
+                        <p>Travis Scott</p>
+                        <button>▶</button>
+                    </article>
+
+                    <article class="music-card">
+                        <img src="box4.jpg" alt="Album">
+                        <h3>Drive Forever</h3>
+                        <p>RUSS</p>
+                        <button>▶</button>
+                    </article>
+                </div>
+            </section>
+
+            <section id="playlists">
+
+                <div class="section-header">
+                    <h2>Featured Playlists</h2>
+                    <a href="#">View all →</a>
+                </div>
+
+                <div class="playlist-grid">
+
+                    <article class="playlist-card">
+                        <img src="box5.webp" alt="Today's Top Hits cover">
+                        <h3>Today's Top Hits</h3>
+                        <p>50 songs</p>
+                    </article>
+
+                    <article class="playlist-card">
+                        <img src="box6.jpg" alt="Chill Hits cover">
+                        <h3>Chill Hits</h3>
+                        <p>40 songs</p>
+                    </article>
+
+                    <article class="playlist-card">
+                        <img src="box7.png" alt="Pop Paradise cover">
+                        <h3>Pop Paradise</h3>
+                        <p>60 songs</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- Right side Playing View -->
+        <aside class="view">
+            <div class="view-header">
+                <h2>Playing Queue</h2>
+                <button>Clear</button>
+            </div>
+    
+            <div class="view-song">
+                <img src="box1.jpg" alt="The weeknd">
+                <div>
+                    <h4>Blinding Lights</h4>
+                    <p>The Weeknd</p>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+    
+    <footer>
+        <div class="current-song">
+            <img id="artist-img" src="box1.jpg" alt="artist">
+
+            <div id="album-song">
+                <a href="#artistAlbum" id="song-title">Blinding Lights</a>
+                <p id="artist-name">The Weeknd</p>
+            </div>
+        </div>
+
+        <div class="music-player">
+            <div class="player-controls">
+              <button type="button"><i class="fa-solid fa-shuffle"></i></button>
+              <button type="button" aria-label="Previous song"><i class="fa-solid fa-backward"></i></button>
+              <button type="button" class="play" aria-label="Play song"><i class="fa-solid fa-play"></i></button>
+              <button type="button" aria-label="Next song"><i class="fa-solid fa-forward"></i></button>
+              <button type="button"><i class="fa-solid fa-repeat"></i></button>
+            </div>
+    
+            <div class="time">
+               <div id="elapsed"></div>
+            </div>
+            <p class="timetext time-now">1:31</p>
+            <p class="timetext time-full">3:46</p>
+        
+            <div class="volume">
+               <i class="fa-solid fa-volume"></i>
+               <input type="range" min="0" max="100">
+            </div>
+
+            <div class="like">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
